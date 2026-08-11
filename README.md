@@ -1,17 +1,33 @@
-# mon_application
+# 📄 Facture Offline - Generateur de Factures Mobile (Flutter)
 
-A new Flutter project.
+**Facture Offline** est une application mobile Android développée avec **Flutter** permettant de générer, personnaliser et exporter rapidement des factures professionnelles au format PDF, entièrement en mode hors-ligne (sans serveur ni connexion Internet requise).
 
-## Getting Started
+## 🛠️ Tech Stack
+- **Framework :** Flutter
+- **Langage :** Dart
+- **Plateforme cible :** Android
+- **Génération de documents :** Package `pdf` & `printing`
+- **Stockage local :** Shared Preferences / Hive / Sqflite (données sauvegardées en local)
+- **UI/UX :** Material Design
 
-This project is a starting point for a Flutter application.
+## 🔑 Fonctionnalités Clés
+- ⚡ **100% Offline :** Aucune connexion Internet requise, fonctionnement fluide et instantané.
+- 📝 **Création de Factures :** Saisie des informations client, détails des articles/services, prix unitaires et quantités.
+- 🧮 **Calcul Automatique :** Calcul direct du total HT, TVA et TTC.
+- 📑 **Exportation PDF :** Génération automatique d'une facture structurée et téléchargeable au format PDF.
+- 🖨️ **Impression & Partage :** Envoi direct de la facture par e-mail, WhatsApp ou impression physique depuis le téléphone.
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Lancement du Projet
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```bash
+# 1. Cloner le projet
+git clone [https://github.com/yassinefati/Facture-Offline.git](https://github.com/yassinefati/Facture-Offline.git)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# 2. Accéder au dossier
+cd Facture-Offline
+
+# 3. Installer les dépendances
+flutter pub get
+
+# 4. Lancer l'application sur un appareil/émulateur Android
+flutter run
